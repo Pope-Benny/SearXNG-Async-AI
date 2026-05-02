@@ -1,0 +1,5 @@
+searxng/
+.env
+*.pyc
+__pycache__/
+.vscode/
